@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SONIQ — تطبيق المتجر</title>
+  <meta name="description" content="SONIQ — تطبيق المتجر: سجّل متجرك، أنشئ طلبات التوصيل بضغطة زر، وتابع سائقك لحظياً. تحميل لأندرويد والكمبيوتر.">
+  <meta property="og:title" content="SONIQ — تطبيق المتجر">
+  <meta property="og:description" content="حمّل تطبيق المتجر: أندرويد APK وويندوز EXE.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" data-scroll>
+        <span class="brand-mark">🏪</span>
+        <span class="brand-name">SONIQ</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#apps" data-i18n="nav.apps">تطبيق المتجر</a>
+        <a href="#how" data-i18n="nav.how">طريقة العمل</a>
+        <a href="#download" data-i18n="nav.download">التحميل</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" id="langSwitch">
+          <button class="lang-opt is-active" data-lang="ar" type="button">عربي</button>
+          <button class="lang-opt" data-lang="en" type="button">EN</button>
+          <button class="lang-opt" data-lang="ckb" type="button">کوردی</button>
+        </div>
+        <a href="#download" class="btn btn-primary btn-sm header-cta" data-scroll>
+          <span data-i18n="header.cta">حمّل الآن</span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== البطل ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge"><span class="pill-dot"></span><span data-i18n="hero.badge">تطبيق المتجر — نظام التوصيل الذكي</span></div>
+          <h1 data-i18n="hero.h1">أدر طلبات متجرك ووصّلها <span class="grad-text">بذكاء مع SONIQ</span></h1>
+          <p class="hero-sub" data-i18n="hero.sub">سجّل متجرك، أنشئ طلبات التوصيل بضغطة زر، وتابع سائقك لحظياً على الخريطة — واستلم سعر بضاعتك فوراً. يعمل على أندرويد والكمبيوتر.</p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary btn-lg" data-scroll>
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 16V4m0 12 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 20h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span data-i18n="hero.downloadBtn">حمّل تطبيق المتجر</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hstat"><b data-i18n="hero.statApps">1</b><span data-i18n="hero.statAppsLbl">تطبيق متجر متكامل</span></div>
+            <div class="hstat"><b data-i18n="hero.statPlat">2</b><span data-i18n="hero.statPlatLbl">منصات (أندرويد + ويندوز)</span></div>
+            <div class="hstat"><b>3</b><span data-i18n="hero.statLang">لغات الواجهة</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="ps-head"><span class="ps-avatar">🏪</span><div><b data-i18n="ps.store">متجرك</b><small data-i18n="ps.hello">أهلاً بك</small></div></div>
+              <div class="ps-stage">
+                <div class="ps-scene is-active" id="psScene"></div>
+                <div class="ps-dots" id="psDots"></div>
+              </div>
+              <div class="ps-map">
+                <svg class="ps-route" viewBox="0 0 100 100" preserveAspectRatio="none">
+                  <path d="M20 62 C 36 56, 54 44, 76 26" stroke="#2563eb" stroke-width="1.1" fill="none" stroke-dasharray="2.5 2" stroke-linecap="round"/>
+                </svg>
+                <span class="ps-pin ps-pin-store">🏪<i data-i18n="ps.store">متجرك</i></span>
+                <span class="ps-pin ps-pin-home">🏠<i data-i18n="ps.customer">الزبون</i></span>
+                <span class="ps-driver" id="psDriver">🛵</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-chip float-chip-1">✅ <span data-i18n="ps.chip1">تتبع لحظي</span></div>
+          <div class="float-chip float-chip-2">💰 <span data-i18n="ps.chip2">استلم سعر بضاعتك</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== المميزات ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="features.eyebrow">المميزات</span>
+          <h2 data-i18n="features.title">كل ما يحتاجه متجرك في مكان واحد</h2>
+          <p data-i18n="features.sub">صمّمنا تطبيق المتجر ليسهّل عملية التوصيل من الطلب حتى الدفع.</p>
+        </div>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#2563eb;">🎯</div>
+            <h3 data-i18n="f1.t">تتبع لحظي على الخريطة</h3>
+            <p data-i18n="f1.d">تابع طلبك من لحظة القبول حتى وصوله لباب الزبون، بخرائط عراقية مدمجة.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#7c3aed;">🔔</div>
+            <h3 data-i18n="f2.t">إشعارات فورية</h3>
+            <p data-i18n="f2.d">تصلك إشعارات فورية بكل طلب جديد، وكل تغيير في حالة الطلب.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#059669;">📊</div>
+            <h3 data-i18n="f3.t">سجل كامل ومحاسبة</h3>
+            <p data-i18n="f3.d">تسجل جميع طلباتك وأموالك تلقائياً، مع تقارير واضحة لكل فترة مالية.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#d97706;">🗺️</div>
+            <h3 data-i18n="f4.t">أفضل مسار للتوصيل</h3>
+            <p data-i18n="f4.d">يوجّه السائق بأفضل طريق من متجرك إلى الزبون، مع خيار تحويل الطلب عند الحاجة.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#0891b2;">💬</div>
+            <h3 data-i18n="f5.t">واجهات بعدة لغات</h3>
+            <p data-i18n="f5.d">الواجهة بالعربية والكردية السورانية مع دعم إنجليزي كامل — اختر لغتك.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-ico" style="--fc:#db2777;">📱</div>
+            <h3 data-i18n="f6.t">على هاتفك أو كمبيوتر المتجر</h3>
+            <p data-i18n="f6.d">تطبيق أندرويد للجوال ونسخة ويندوز للمكتب — نفس الحساب يعمل على الاثنين.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== التطبيق ===== -->
+    <section class="section section-alt" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="apps.eyebrow">التطبيق</span>
+          <h2 data-i18n="apps.title">تطبيق المتجر</h2>
+          <p data-i18n="apps.sub">حمّله على هاتفك أو كمبيوتر متجرك — وابدأ التوصيل خلال دقائق.</p>
+        </div>
+        <div class="app-single">
+          <div class="app-card app-card-featured">
+            <div class="app-card-top">
+              <div class="app-logo" style="--lc:#2563eb;">🏪</div>
+              <span class="app-tag" data-i18n="apps.storeTag">النسخة الرسمية</span>
+            </div>
+            <h3 data-i18n="apps.store">تطبيق المتجر</h3>
+            <p data-i18n="apps.storeDesc">سجّل متجرك، أنشئ طلبات التوصيل بضغطة زر، استلم سعر بضاعتك فوراً، وتابع سائقك لحظياً على الخريطة.</p>
+            <ul class="app-list">
+              <li data-i18n="apps.storeL1">إنشاء طلب توصيل خلال ثوانٍ</li>
+              <li data-i18n="apps.storeL2">استلام سعر البضاعة من السائق عند الاستلام</li>
+              <li data-i18n="apps.storeL3">متابعة الطلب لحظياً حتى التوصيل</li>
+            </ul>
+            <div class="app-dl app-dl-2">
+              <a class="btn btn-primary" href="https://github.com/XRZGARX/soniq-downloads/releases/latest/download/SONIQ-Store.apk" download>
+                <svg class="ico" viewBox="0 0 24 24"><path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm7 5v7m-3-4 3 3 3-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span><b data-i18n="dl.android">تحميل أندرويد</b><small data-i18n="dl.apk">APK · 845 KB</small></span>
+              </a>
+              <a class="btn btn-dark" href="https://github.com/XRZGARX/soniq-downloads/releases/latest/download/SONIQ-Store-Setup.exe" download>
+                <svg class="ico" viewBox="0 0 24 24"><path d="M4 7 3 12l5-2.5L12 4 7.5 3 4 7Z M4 7 6 20l6-5.5L12 10 4 7Zm10.5 4.5 5-2L21 5l-5 2-1.5 4.5ZM14.5 11.5 21 19l-3 2-3.5-6L14.5 11.5Z" fill="currentColor"/></svg>
+                <span><b data-i18n="dl.windows">تحميل ويندوز</b><small data-i18n="dl.exe">EXE · 86 MB</small></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== طريقة العمل ===== -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="how.eyebrow">طريقة العمل</span>
+          <h2 data-i18n="how.title">أربع خطوات بسيطة</h2>
+          <p data-i18n="how.sub">من إنشاء الطلب حتى استلام سعر بضاعتك — كل شيء آلي وواضح.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3 data-i18n="step1.t">سجّل متجرك</h3>
+            <p data-i18n="step1.d">أفتح التطبيق وسجّل متجرك ببيانات بسيطة، أو سجّل الدخول إن كان لديك حساب.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3 data-i18n="step2.t">أنشئ طلب توصيل</h3>
+            <p data-i18n="step2.d">حدّد عنوان الزبون وسعر البضاعة واضغط إنشاء — يصلك الطلب لأقرب السائقين فوراً.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3 data-i18n="step3.t">استلم سعر بضاعتك</h3>
+            <p data-i18n="step3.d">السائق يستلم البضاعة من متجرك ويدفع لك سعرها فوراً، ثم يوصلها للزبون.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h3 data-i18n="step4.t">تابع طلبك لحظياً</h3>
+            <p data-i18n="step4.d">شاهد السائق على الخريطة حتى يُسلّم الطلب ويُغلق في سجلك تلقائياً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== التحميل ===== -->
+    <section class="section download-sec" id="download">
+      <div class="container">
+        <div class="download-box">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="dl.eyebrow">تحميل مباشر</span>
+            <h2 data-i18n="dl.title">جاهز لبدء التوصيل؟</h2>
+            <p data-i18n="dl.sub">حمّل تطبيق المتجر الآن — على هاتفك أو كمبيوتر متجرك.</p>
+          </div>
+          <div class="dl-links">
+            <a class="dl-card" href="https://github.com/XRZGARX/soniq-downloads/releases/latest/download/SONIQ-Store.apk" download>
+              <span class="dl-ico">🏪</span>
+              <span class="dl-info"><b data-i18n="apps.store">تطبيق المتجر</b><small data-i18n="dl.android2">أندرويد APK</small></span>
+              <span class="dl-go">↓</span>
+            </a>
+            <a class="dl-card" href="https://github.com/XRZGARX/soniq-downloads/releases/latest/download/SONIQ-Store-Setup.exe" download>
+              <span class="dl-ico">🏪</span>
+              <span class="dl-info"><b data-i18n="apps.store">تطبيق المتجر</b><small data-i18n="dl.windows2">ويندوز EXE</small></span>
+              <span class="dl-go">↓</span>
+            </a>
+          </div>
+          <div class="dl-note">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="dl.note">ملاحظة: على أندرويد، عند تثبيت الـ APK قد يُطلب منك السماح بالتثبيت من مصادر غير معروفة. نسخة الكمبيوتر تُثبّت بالطريقة المعتادة.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" data-scroll>
+          <span class="brand-mark">🏪</span>
+          <span class="brand-name">SONIQ</span>
+        </a>
+        <p data-i18n="footer.tagline">تطبيق المتجر الذكي — أدر طلباتك ووصّلها بسهولة.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features" data-i18n="nav.features" data-scroll>المميزات</a>
+        <a href="#apps" data-i18n="nav.apps" data-scroll>تطبيق المتجر</a>
+        <a href="#how" data-i18n="nav.how" data-scroll>طريقة العمل</a>
+        <a href="#download" data-i18n="nav.download" data-scroll>التحميل</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> SONIQ — <span data-i18n="footer.rights">جميع الحقوق محفوظة.</span></span>
+      <span data-i18n="footer.lang">صُنع بثلاث لغات 💙</span>
+    </div>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
